@@ -3,6 +3,19 @@
   "site": "michinoeki",
   "site_name": "道の駅ポチ",
   "site_url": "https://michinoeki.netaful.jp/",
-  "generated": "2026-11-28T15:11:50+09:00",
-  "items": []
+  "generated": "2026-12-19T08:24:13+09:00",
+  "items": [
+    {
+      "id": "michinoeki:fujiyoshida",
+      "title": "富士吉田",
+      "url": "https://michinoeki.netaful.jp/station/fujiyoshida/",
+      "date": "2026-12-19",
+      "note": "山梨県",
+      "image": null,
+      "image_link": null,
+      "source": "michinoeki",
+      "source_name": "道の駅ポチ",
+      "icon": null
+    }
+  ]
 }
