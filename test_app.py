@@ -168,7 +168,7 @@ class Rendering(unittest.TestCase):
         self.assertIn('<dt>休館日</dt><dd class="ms-unknown">未確認</dd>', text)
 
     def test_genre_pages(self):
-        for slug, count in (("ev", 730), ("onsen", 173), ("dogrun", 79), ("restaurant", 1061), ("shop", 1212)):
+        for slug, count in (("ev", 731), ("onsen", 173), ("dogrun", 79), ("restaurant", 1061), ("shop", 1212)):
             code, text = self.get("/genre/%s/" % slug)
             self.assertEqual(code, 200, slug)
             self.assertEqual(text.count('class="ms-card"'), count, slug)
@@ -617,7 +617,7 @@ class FeedJson(unittest.TestCase):
         self.assertEqual(len(items), 20)
         dates = [it["date"] for it in items]
         self.assertEqual(dates, sorted(dates, reverse=True))
-        self.assertTrue(all("2026-11-18" <= d <= "2026-11-21" for d in dates))
+        self.assertTrue(all("2026-11-18" <= d <= "2026-12-19" for d in dates))  # 富士吉田の再確認 2026-12-19 を含む
         self.assertEqual(len({it["id"] for it in items}), 20)
         for it in items:
             self.assertTrue(it["id"].startswith("michinoeki:"))
