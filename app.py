@@ -62,6 +62,7 @@ SERIES_SITES = (
     ("セールカレンダーポチ", "セールとお得な日", "https://sale.netaful.jp/"),
     ("100均ポチ", "ダイソーの新商品", "https://100kin.netaful.jp/"),
     ("ガチャポチ", "ガチャの新作", "https://gacha.netaful.jp/"),
+    ("展覧会ポチ", "展覧会の会期", "https://tenrankai.netaful.jp/"),
 )
 
 # トップの都道府県一覧の地方区分（各区分の中は北から南、JISの県コード順）。
